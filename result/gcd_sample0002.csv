@@ -1,0 +1,10 @@
+,step,all_goals,target_goal,use_tactic,is_apply_tactic,proving,error
+0,0,"
+⊢ ∀ (n : ℕ), n.gcd n = n","
+⊢ ∀ (n : ℕ), n.gcd n = n",intro n,True,progress,
+1,1,"n : ℕ
+⊢ n.gcd n = n","n : ℕ
+⊢ n.gcd n = n",rw [gcd_comm],False,progress,"[Message(data='Unknown identifier `gcd_comm`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+2,2,"n : ℕ
+⊢ n.gcd n = n","n : ℕ
+⊢ n.gcd n = n",simp,True,end,

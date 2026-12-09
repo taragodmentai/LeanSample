@@ -1,0 +1,778 @@
+,step,all_goals,target_goal,use_tactic,is_apply_tactic,proving,error
+0,0,"
+⊢ schurNumber 1 1","
+⊢ schurNumber 1 1",unfold schurNumber,True,progress,
+1,1,"
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 1} 1","
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 1} 1",rw [← maximal_iff_isGreatest],True,progress,
+2,2,"
+⊢ Maximal (fun x => x ∈ {x | 0 < x ∧ schurNumber_req x 1}) 1","
+⊢ Maximal (fun x => x ∈ {x | 0 < x ∧ schurNumber_req x 1}) 1",rw [Maximal],True,progress,
+3,3,"
+⊢ 1 ∈ {x | 0 < x ∧ schurNumber_req x 1} ∧ ∀ ⦃y : ℕ⦄, y ∈ {x | 0 < x ∧ schurNumber_req x 1} → 1 ≤ y → y ≤ 1","
+⊢ 1 ∈ {x | 0 < x ∧ schurNumber_req x 1} ∧ ∀ ⦃y : ℕ⦄, y ∈ {x | 0 < x ∧ schurNumber_req x 1} → 1 ≤ y → y ≤ 1",simp,True,progress,
+4,4,"
+⊢ schurNumber_req 1 1 ∧ ∀ ⦃y : ℕ⦄, 0 < y → schurNumber_req y 1 → 1 ≤ y → y ≤ 1","
+⊢ schurNumber_req 1 1 ∧ ∀ ⦃y : ℕ⦄, 0 < y → schurNumber_req y 1 → 1 ≤ y → y ≤ 1",simp_rw [schurNumber_req],True,progress,
+5,5,"
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1",constructor,True,progress,
+6,6,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+7,7,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+8,8,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",use P,False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+9,9,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+10,10,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S _ =>?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+11,11,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+12,13,"
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1",constructor,True,progress,
+13,14,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",use P,False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+14,15,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P,?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+15,16,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",use P,False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+16,17,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S hS ↦?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+17,18,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+18,19,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S hS =>?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+19,21,"
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1",constructor,True,progress,
+20,22,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P,?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+21,23,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+22,24,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S hS ↦?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+23,25,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+24,26,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+25,27,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+26,29,"
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\n⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+27,30,"
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\n⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+28,31,"
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","
+⊢ (∃ P, ∀ S ∈ (↑P).parts, schur_req S) ∧ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1",constructor,True,progress,
+29,32,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+30,33,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S hS ↦?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+31,34,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",use P,False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+32,35,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S hS ↦?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+33,36,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P,?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+34,37,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → (∃ P, ∀ S ∈ (↑P).parts, schur_req S) → 1 ≤ y → y ≤ 1","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S hS =>?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+35,40,"
+⊢ schurNumber_req 1 1 ∧ ∀ ⦃y : ℕ⦄, 0 < y → schurNumber_req y 1 → 1 ≤ y → y ≤ 1","
+⊢ schurNumber_req 1 1 ∧ ∀ ⦃y : ℕ⦄, 0 < y → schurNumber_req y 1 → 1 ≤ y → y ≤ 1",constructor,True,progress,
+36,41,"case left
+
+⊢ schurNumber_req 1 1
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y → schurNumber_req y 1 → 1 ≤ y → y ≤ 1","case left
+
+⊢ schurNumber_req 1 1",constructor,True,progress,
+37,42,"case left.h
+
+⊢ ∀ S ∈ (↑?left.w).parts, schur_req S
+
+case left.w
+
+⊢ k_separate 1 (NaturalSet 1)","case left.h
+
+⊢ ∀ S ∈ (↑?left.w).parts, schur_req S",intro S hS,True,progress,
+38,43,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",constructor,False,progress,"[Message(data='Tactic `constructor` failed: target is not an inductive datatype\n\ncase left.h\nS : Finset ℕ\nhS : S ∈ (↑?left.w).parts\n⊢ schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+39,44,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",exact schur_req S hS,False,progress,"[Message(data='Function expected at\n  schur_req S\nbut this term has type\n  Prop\n\nNote: Expected a function because this term is being applied to the argument\n  hS', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+40,45,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",exact schur_req S hS,False,progress,"[Message(data='Function expected at\n  schur_req S\nbut this term has type\n  Prop\n\nNote: Expected a function because this term is being applied to the argument\n  hS', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+41,46,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",constructor,False,progress,"[Message(data='Tactic `constructor` failed: target is not an inductive datatype\n\ncase left.h\nS : Finset ℕ\nhS : S ∈ (↑?left.w).parts\n⊢ schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+42,47,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",exfalso,True,progress,
+43,48,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",exact hS.2,False,progress,"[Message(data='Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression\n  hS\nhas type\n  Quot.lift (fun l => S ∈ l) ⋯ (↑?left.w).parts.val\nwhich is not a one-constructor inductive type.', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+44,49,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",exact hS.2,False,progress,"[Message(data='Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression\n  hS\nhas type\n  Quot.lift (fun l => S ∈ l) ⋯ (↑?left.w).parts.val\nwhich is not a one-constructor inductive type.', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+45,50,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",exact hS.2,False,progress,"[Message(data='Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression\n  hS\nhas type\n  Quot.lift (fun l => S ∈ l) ⋯ (↑?left.w).parts.val\nwhich is not a one-constructor inductive type.', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+46,51,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",rw [Finset.mem_parts] at hS,False,progress,"[Message(data='Unknown constant `Finset.mem_parts`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+47,52,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",rw [Finset.mem_parts] at hS,False,progress,"[Message(data='Unknown constant `Finset.mem_parts`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+48,53,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",rw [Finset.mem_parts] at hS,False,progress,"[Message(data='Unknown constant `Finset.mem_parts`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+49,55,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",rw [Finset.mem_parts] at hS,False,progress,"[Message(data='Unknown constant `Finset.mem_parts`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+50,57,"case left.h
+
+⊢ ∀ S ∈ (↑?left.w).parts, schur_req S
+
+case left.w
+
+⊢ k_separate 1 (NaturalSet 1)","case left.h
+
+⊢ ∀ S ∈ (↑?left.w).parts, schur_req S",intro S hS,True,progress,
+51,58,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",exact schur_req S hS,False,progress,"[Message(data='Function expected at\n  schur_req S\nbut this term has type\n  Prop\n\nNote: Expected a function because this term is being applied to the argument\n  hS', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+52,59,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",rw [Finset.mem_parts] at hS,False,progress,"[Message(data='Unknown constant `Finset.mem_parts`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+53,60,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",exfalso,True,progress,
+54,61,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",exact hS.1,False,progress,"[Message(data='Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression\n  hS\nhas type\n  Quot.lift (fun l => S ∈ l) ⋯ (↑?left.w).parts.val\nwhich is not a one-constructor inductive type.', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+55,62,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",exact hS.1,False,progress,"[Message(data='Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression\n  hS\nhas type\n  Quot.lift (fun l => S ∈ l) ⋯ (↑?left.w).parts.val\nwhich is not a one-constructor inductive type.', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+56,63,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",exact hS.1,False,progress,"[Message(data='Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression\n  hS\nhas type\n  Quot.lift (fun l => S ∈ l) ⋯ (↑?left.w).parts.val\nwhich is not a one-constructor inductive type.', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+57,64,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",rw [Finset.mem_parts] at hS,False,progress,"[Message(data='Unknown constant `Finset.mem_parts`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+58,65,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",exact hS.1,False,progress,"[Message(data='Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression\n  hS\nhas type\n  Quot.lift (fun l => S ∈ l) ⋯ (↑?left.w).parts.val\nwhich is not a one-constructor inductive type.', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+59,66,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",rw [Finset.mem_parts] at hS,False,progress,"[Message(data='Unknown constant `Finset.mem_parts`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+60,68,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",exfalso,True,progress,
+61,69,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",rw [Finset.mem_parts] at hS,False,progress,"[Message(data='Unknown constant `Finset.mem_parts`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+62,70,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",exact hS.1,False,progress,"[Message(data='Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression\n  hS\nhas type\n  Quot.lift (fun l => S ∈ l) ⋯ (↑?left.w).parts.val\nwhich is not a one-constructor inductive type.', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+63,71,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",exact hS.2,False,progress,"[Message(data='Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression\n  hS\nhas type\n  Quot.lift (fun l => S ∈ l) ⋯ (↑?left.w).parts.val\nwhich is not a one-constructor inductive type.', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+64,72,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",rw [Finset.mem_parts] at hS,False,progress,"[Message(data='Unknown constant `Finset.mem_parts`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+65,73,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",rw [Finset.mem_parts] at hS,False,progress,"[Message(data='Unknown constant `Finset.mem_parts`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+66,74,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ False",exact hS.1,False,progress,"[Message(data='Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression\n  hS\nhas type\n  Quot.lift (fun l => S ∈ l) ⋯ (↑?left.w).parts.val\nwhich is not a one-constructor inductive type.', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+67,76,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",constructor,False,progress,"[Message(data='Tactic `constructor` failed: target is not an inductive datatype\n\ncase left.h\nS : Finset ℕ\nhS : S ∈ (↑?left.w).parts\n⊢ schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+68,77,"case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+hS : S ∈ (↑?left.w).parts
+⊢ schur_req S",rw [Finset.mem_parts] at hS,False,progress,"[Message(data='Unknown constant `Finset.mem_parts`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+69,79,"case left.h
+
+⊢ ∀ S ∈ (↑?left.w).parts, schur_req S
+
+case left.w
+
+⊢ k_separate 1 (NaturalSet 1)","case left.h
+
+⊢ ∀ S ∈ (↑?left.w).parts, schur_req S",intro S _,True,progress,
+70,80,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ schur_req S",exact schur_req S,False,progress,"[Message(data='Type mismatch\n  schur_req S\nhas type\n  Prop\nof sort `Type` but is expected to have type\n  schur_req S\nof sort `Prop`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+71,81,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ schur_req S",constructor,False,progress,"[Message(data='Tactic `constructor` failed: target is not an inductive datatype\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\n⊢ schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+72,82,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ schur_req S",exact schur_req S,False,progress,"[Message(data='Type mismatch\n  schur_req S\nhas type\n  Prop\nof sort `Type` but is expected to have type\n  schur_req S\nof sort `Prop`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+73,83,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ schur_req S","refine ⟨schur_req S,?_⟩",False,progress,"[Message(data='Invalid `⟨...⟩` notation: The expected type\n  ∀ a ∈ S, ∀ b ∈ S, ∀ c ∈ S, a + b ≠ c\nis not an inductive type\n\nNote: This notation can only be used when the expected type is an inductive type with a single constructor', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+74,84,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ schur_req S","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ schur_req S",rw [schur_req],True,progress,
+75,85,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ ∀ a ∈ S, ∀ b ∈ S, ∀ c ∈ S, a + b ≠ c","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ ∀ a ∈ S, ∀ b ∈ S, ∀ c ∈ S, a + b ≠ c",intro a ha b hb c hb hc,True,progress,
+76,86,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\na : ℕ\nha : a ∈ S\nb : ℕ\nhb✝ : b ∈ S\nc : ℕ\nhb : c ∈ S\nhc : a + b = c\n⊢ False', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+77,87,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\na : ℕ\nha : a ∈ S\nb : ℕ\nhb✝ : b ∈ S\nc : ℕ\nhb : c ∈ S\nhc : a + b = c\n⊢ False', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+78,88,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False",rw [← hc] at ha,False,progress,"[Message(data='Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  c\nin the target expression\n  a ∈ S\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\na : ℕ\nha : a ∈ S\nb : ℕ\nhb✝ : b ∈ S\nc : ℕ\nhb : c ∈ S\nhc : a + b = c\n⊢ False', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+79,89,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\na : ℕ\nha : a ∈ S\nb : ℕ\nhb✝ : b ∈ S\nc : ℕ\nhb : c ∈ S\nhc : a + b = c\n⊢ False', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+80,90,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False",rw [← hc] at ha,False,progress,"[Message(data='Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  c\nin the target expression\n  a ∈ S\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\na : ℕ\nha : a ∈ S\nb : ℕ\nhb✝ : b ∈ S\nc : ℕ\nhb : c ∈ S\nhc : a + b = c\n⊢ False', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+81,91,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb✝ : b ∈ S
+c : ℕ
+hb : c ∈ S
+hc : a + b = c
+⊢ False",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\na : ℕ\nha : a ∈ S\nb : ℕ\nhb✝ : b ∈ S\nc : ℕ\nhb : c ∈ S\nhc : a + b = c\n⊢ False', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+82,93,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ ∀ a ∈ S, ∀ b ∈ S, ∀ c ∈ S, a + b ≠ c","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+⊢ ∀ a ∈ S, ∀ b ∈ S, ∀ c ∈ S, a + b ≠ c",intro a ha b hb c hc,True,progress,
+83,94,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+c : ℕ
+hc : c ∈ S
+⊢ a + b ≠ c","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+c : ℕ
+hc : c ∈ S
+⊢ a + b ≠ c",rintro rfl,True,progress,
+84,95,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+hc : a + b ∈ S
+⊢ False","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+hc : a + b ∈ S
+⊢ False",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\na : ℕ\nha : a ∈ S\nb : ℕ\nhb : b ∈ S\nhc : a + b ∈ S\n⊢ False', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+85,96,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+hc : a + b ∈ S
+⊢ False","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+hc : a + b ∈ S
+⊢ False",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\na : ℕ\nha : a ∈ S\nb : ℕ\nhb : b ∈ S\nhc : a + b ∈ S\n⊢ False', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+86,97,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+hc : a + b ∈ S
+⊢ False","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+hc : a + b ∈ S
+⊢ False",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\na : ℕ\nha : a ∈ S\nb : ℕ\nhb : b ∈ S\nhc : a + b ∈ S\n⊢ False', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+87,98,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+hc : a + b ∈ S
+⊢ False","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+hc : a + b ∈ S
+⊢ False",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\na : ℕ\nha : a ∈ S\nb : ℕ\nhb : b ∈ S\nhc : a + b ∈ S\n⊢ False', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+88,99,"case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+hc : a + b ∈ S
+⊢ False","case left.h
+S : Finset ℕ
+a✝ : S ∈ (↑?left.w).parts
+a : ℕ
+ha : a ∈ S
+b : ℕ
+hb : b ∈ S
+hc : a + b ∈ S
+⊢ False",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left.h\nS : Finset ℕ\na✝ : S ∈ (↑?left.w).parts\na : ℕ\nha : a ∈ S\nb : ℕ\nhb : b ∈ S\nhc : a + b ∈ S\n⊢ False', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"

@@ -1,0 +1,541 @@
+# time python useReProver.py
+2026-12-10 02:43:45.393 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.lean:<module>:39 - Using GitHub personal access token for authentication
+2026-12-10 02:43:47.366 +09:00 | INFO     | lean_dojo_v2.database.dynamic_database:__init__:58 - Initializing new database at dynamic_database.json
+2026-12-10 03:16:36.299 +09:00 | INFO     | lean_dojo_v2.database.dynamic_database:trace_repository:466 - Generating benchmark at /root/expLeanDJv2/src/raid/data/sample_4349ba8ad999fbd4255042118f7d7e7a6214338f
+2026-12-10 03:16:36.309 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:generate_benchmark:405 - Repository: sample_4349ba8ad999fbd4255042118f7d7e7a6214338f
+2026-12-10 03:16:36.788 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.trace:get_traced_repo_path:202 - Tracing sample_4349ba8ad999fbd4255042118f7d7e7a6214338f
+2026-12-10 03:16:36.793 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.trace:get_traced_repo_path:204 - Working in the temporary directory /tmp/tmpi5o8a4gk
+2026-12-10 03:16:36.800 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.lean:clone_and_checkout:620 - Cloning sample_4349ba8ad999fbd4255042118f7d7e7a6214338f
+2026-12-10 03:16:37.087 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.trace:_trace:132 - Tracing sample_4349ba8ad999fbd4255042118f7d7e7a6214338f
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision 'c5ea00351c28e24afc9f0f84379aa41082b1188f'
+info: plausible: cloning https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'a456461b368b71d2accd95234832cd9c174b5437'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision 'c5d5b8fe6e5158def25cd28eb94e4141ad97c843'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision '515cf9d0c00ece5e661f6de4326a53dedc1e8ea1'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision 'a84b3e2475d5c5ab979567b1ad8aea21b764bcf8'
+info: aesop: cloning https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '558915ae105bfd8074e22d597613d1961822adc2'
+info: Qq: cloning https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'a6e6c34c4ef182f83b219a3a5a385f51f44bdc4c'
+info: batteries: cloning https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '32dc18cde3684679f3c003de608743b57498c56f'
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '6b907cf12b2e445ccb7c24bc208ef04a1f39e84c'
+⚠ [778/780] Built Sample.Basic
+warning: Sample/Basic.lean:1:1: * '-/':
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Sample/Basic.lean:7:0: The module doc-string for a file should be the first command after the imports.
+Please, add a module doc-string before `def NaturalSet (n : ℕ) : Finset ℕ :=
+  Finset.Icc 1 n`.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Sample/Basic.lean:1:1: * '-/':
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Sample/Basic.lean:7:0: The module doc-string for a file should be the first command after the imports.
+Please, add a module doc-string before `def k_separate (k : ℕ) (NP : Finset ℕ) : Type :=
+  { P : Finpartition NP // P.parts.card ≤ k }`.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Sample/Basic.lean:1:1: * '-/':
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Sample/Basic.lean:7:0: The module doc-string for a file should be the first command after the imports.
+Please, add a module doc-string before `def schur_req (S : Finset ℕ) : Prop :=
+  ∀ a ∈ S, ∀ b ∈ S, ∀ c ∈ S, a + b ≠ c`.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Sample/Basic.lean:1:1: * '-/':
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Sample/Basic.lean:7:0: The module doc-string for a file should be the first command after the imports.
+Please, add a module doc-string before `def schurNumber_req (n k : ℕ) : Prop :=
+  ∃ P : k_separate k (NaturalSet n), ∀ S ∈ P.val.parts, schur_req S`.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Sample/Basic.lean:1:1: * '-/':
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Sample/Basic.lean:7:0: The module doc-string for a file should be the first command after the imports.
+Please, add a module doc-string before `def schurNumber (k n : ℕ) : Prop :=
+  IsGreatest {x : ℕ | 0 < x ∧ schurNumber_req x k} n`.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Sample/Basic.lean:1:1: * '-/':
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Sample/Basic.lean:7:0: The module doc-string for a file should be the first command after the imports.
+Please, add a module doc-string before ``.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [779/780] Built Sample
+warning: Sample.lean:3:8: declaration uses `sorry`
+warning: Sample.lean:6:8: declaration uses `sorry`
+warning: Sample.lean:9:8: declaration uses `sorry`
+warning: Sample.lean:12:8: declaration uses `sorry`
+Build completed successfully (780 jobs).
+2026-12-10 03:20:04.006 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.lean:<module>:39 - Using GitHub personal access token for authentication
+2026-12-10 03:20:06.475 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.trace:_trace:166 - Running lake env lean --threads 10 --run ExtractData.lean
+  1%|█▉                                                                                                                                                                       | 37/3185 [00:50<39:23,  1.33it/s]WARNING: Failed to process /tmp/tmpi5o8a4gk/sample/.lake/packages/importGraph/MainGraph.lean
+ 96%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████       | 3053/3185 [40:45<16:25,  7.46s/it]WARNING: Failed to process /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/Mathlib/Data/Finset/Basic.lean
+WARNING: Failed to process /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/Mathlib/Data/Finset/Pairwise.lean
+ 96%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████      | 3071/3185 [42:08<08:10,  4.30s/it]WARNING: Failed to process /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/Mathlib/Data/Finset/Lattice/Lemmas.lean
+WARNING: Failed to process /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/Mathlib/Data/Finset/Erase.lean
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▏| 3170/3185 [45:25<00:36,  2.45s/it]2026-12-10 04:05:33.138 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.trace:_trace:169 - Verifying traced files
+2026-12-10 04:05:33.435 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Erase.dep_paths
+2026-12-10 04:05:33.437 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Basic.dep_paths
+2026-12-10 04:05:33.437 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/importGraph/.lake/build/ir/MainGraph.ast.json
+2026-12-10 04:05:33.437 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Pairwise.dep_paths
+2026-12-10 04:05:33.439 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Lattice/Lemmas.dep_paths
+2026-12-10 04:05:33.440 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Erase.ast.json
+2026-12-10 04:05:33.440 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/batteries/.lake/build/ir/runLinter.dep_paths
+2026-12-10 04:05:33.440 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Pairwise.ast.json
+2026-12-10 04:05:33.440 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Basic.ast.json
+2026-12-10 04:05:33.440 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Lattice/Lemmas.ast.json
+2026-12-10 04:05:33.440 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/importGraph/.lake/build/ir/MainGraph.dep_paths
+2026-12-10 04:05:33.441 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.trace:check_files:120 - Missing /tmp/tmpi5o8a4gk/sample/.lake/packages/batteries/.lake/build/ir/runLinter.ast.json
+2026-12-10 04:05:33.717 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.traced_data:from_traced_files:1103 - Parsing 3179 *.ast.json files in /tmp/tmpi5o8a4gk/sample with 9 workers
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 3179/3179 [06:28<00:00,  8.19it/s]
+2026-12-10 04:12:02.160 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.lean:get_dependencies:637 - Querying the dependencies of sample_4349ba8ad999fbd4255042118f7d7e7a6214338f
+2026-12-10 04:12:11.370 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Lattice/Lemmas.lean: /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Lattice/Lemmas.ast.json does not exist
+2026-12-10 04:12:11.370 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Basic.lean: /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Basic.ast.json does not exist
+2026-12-10 04:12:12.450 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Pairwise.lean: /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Pairwise.ast.json does not exist
+2026-12-10 04:12:12.726 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Lattice/Lemmas.lean: /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Lattice/Lemmas.ast.json does not exist
+2026-12-10 04:12:12.726 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Basic.lean: /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Basic.ast.json does not exist
+2026-12-10 04:12:14.443 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Basic.lean: /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Basic.ast.json does not exist
+2026-12-10 04:12:14.681 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Lattice/Lemmas.lean: /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Lattice/Lemmas.ast.json does not exist
+2026-12-10 04:12:14.681 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Erase.lean: /tmp/tmpi5o8a4gk/sample/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Erase.ast.json does not exist
+2026-12-10 04:12:14.954 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.traced_data:save_to_disk:1135 - Saving 3179 traced XML files to /tmp/tmpi5o8a4gk/sample with 9 workers
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 3179/3179 [01:09<00:00, 45.59it/s]
+2026-12-10 04:13:59.732 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.trace:trace:240 - Loading the traced repo from /root/.cache/lean_dojo/gitpython-sample-4349ba8ad999fbd4255042118f7d7e7a6214338f/sample_d
+2026-12-10 04:16:22.420 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.traced_data:load_from_disk:1153 - Loading 3179 traced XML files from /root/.cache/lean_dojo/gitpython-sample-4349ba8ad999fbd4255042118f7d7e7a6214338f/sample_d with 9 workers
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 3179/3179 [02:44<00:00, 19.28it/s]
+2026-12-10 04:19:07.284 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.lean:get_dependencies:637 - Querying the dependencies of sample_d_4349ba8ad999fbd4255042118f7d7e7a6214338f
+2026-12-10 04:19:07.285 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.traced_data:load_from_disk:1172 - Building dependency graph from loaded traced files
+2026-12-10 04:19:07.501 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Pairwise.lean: /root/.cache/lean_dojo/gitpython-sample-4349ba8ad999fbd4255042118f7d7e7a6214338f/sample_d/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Pairwise.ast.json does not exist
+2026-12-10 04:19:07.788 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Lattice/Lemmas.lean: /root/.cache/lean_dojo/gitpython-sample-4349ba8ad999fbd4255042118f7d7e7a6214338f/sample_d/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Lattice/Lemmas.ast.json does not exist
+2026-12-10 04:19:07.789 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Basic.lean: /root/.cache/lean_dojo/gitpython-sample-4349ba8ad999fbd4255042118f7d7e7a6214338f/sample_d/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Basic.ast.json does not exist
+2026-12-10 04:19:07.797 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Lattice/Lemmas.lean: /root/.cache/lean_dojo/gitpython-sample-4349ba8ad999fbd4255042118f7d7e7a6214338f/sample_d/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Lattice/Lemmas.ast.json does not exist
+2026-12-10 04:19:07.798 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Erase.lean: /root/.cache/lean_dojo/gitpython-sample-4349ba8ad999fbd4255042118f7d7e7a6214338f/sample_d/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Erase.ast.json does not exist
+2026-12-10 04:19:07.801 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Lattice/Lemmas.lean: /root/.cache/lean_dojo/gitpython-sample-4349ba8ad999fbd4255042118f7d7e7a6214338f/sample_d/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Lattice/Lemmas.ast.json does not exist
+2026-12-10 04:19:07.801 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Basic.lean: /root/.cache/lean_dojo/gitpython-sample-4349ba8ad999fbd4255042118f7d7e7a6214338f/sample_d/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Basic.ast.json does not exist
+2026-12-10 04:19:07.803 +09:00 | WARNING  | lean_dojo_v2.lean_dojo.data_extraction.traced_data:_build_dependency_graph:981 - Failed to load dependency .lake/packages/mathlib/Mathlib/Data/Finset/Basic.lean: /root/.cache/lean_dojo/gitpython-sample-4349ba8ad999fbd4255042118f7d7e7a6214338f/sample_d/.lake/packages/mathlib/.lake/build/ir/Mathlib/Data/Finset/Basic.ast.json does not exist
+2026-12-10 04:19:16.546 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:generate_benchmark:412 - Repository tracing completed successfully
+2026-12-10 04:19:20.302 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:split_data:128 - Total theorems: 17091, Validation: 3418, Test: 3418
+2026-12-10 04:19:20.302 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:split_randomly:59 - Splitting theorems randomly
+2026-12-10 04:19:20.304 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:split_by_premise:74 - Splitting theorems by novel premises
+2026-12-10 04:19:20.602 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:generate_benchmark:421 - Data splitting completed
+2026-12-10 04:19:21.210 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:export_proofs:224 - Saved 10255 theorems with 11030 tactics to /root/expLeanDJv2/src/raid/data/sample_4349ba8ad999fbd4255042118f7d7e7a6214338f/random/train.json
+2026-12-10 04:19:21.413 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:export_proofs:224 - Saved 3418 theorems with 3518 tactics to /root/expLeanDJv2/src/raid/data/sample_4349ba8ad999fbd4255042118f7d7e7a6214338f/random/val.json
+2026-12-10 04:19:21.616 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:export_proofs:224 - Saved 3418 theorems with 3557 tactics to /root/expLeanDJv2/src/raid/data/sample_4349ba8ad999fbd4255042118f7d7e7a6214338f/random/test.json
+2026-12-10 04:19:22.255 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:export_proofs:224 - Saved 10246 theorems with 7966 tactics to /root/expLeanDJv2/src/raid/data/sample_4349ba8ad999fbd4255042118f7d7e7a6214338f/novel_premises/train.json
+2026-12-10 04:19:22.505 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:export_proofs:224 - Saved 3418 theorems with 5089 tactics to /root/expLeanDJv2/src/raid/data/sample_4349ba8ad999fbd4255042118f7d7e7a6214338f/novel_premises/val.json
+2026-12-10 04:19:22.754 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:export_proofs:224 - Saved 3420 theorems with 5047 tactics to /root/expLeanDJv2/src/raid/data/sample_4349ba8ad999fbd4255042118f7d7e7a6214338f/novel_premises/test.json
+2026-12-10 04:19:22.754 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:export_proofs:230 - Total theorems exported: 17091
+2026-12-10 04:19:28.533 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:export_premises:273 - Exported 97817 premises from 3179 files to /root/expLeanDJv2/src/raid/data/sample_4349ba8ad999fbd4255042118f7d7e7a6214338f/corpus.jsonl
+2026-12-10 04:19:28.556 +09:00 | INFO     | lean_dojo_v2.lean_dojo.data_extraction.dataset:generate_benchmark:427 - Dataset generation complete: 17091 theorems, 97817 premises, 3179 files
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 3418/3418 [00:00<00:00, 296311.25it/s]
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 10255/10255 [00:00<00:00, 285511.46it/s]
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 3418/3418 [00:00<00:00, 311451.90it/s]
+2026-12-10 04:19:29.881 +09:00 | INFO     | lean_dojo_v2.lean_agent.generator.model:__init__:168 - Without retrieval
+Loading weights: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 170/170 [00:00<00:00, 293.97it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Loading weights: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 111/111 [00:00<00:00, 238.66it/s]
+2026-12-10 04:19:38.666 +09:00 | INFO     | lean_dojo_v2.lean_agent.retrieval.model:reindex_corpus:283 - Re-indexing the retrieval corpus
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 3057/3057 [25:52<00:00,  1.97it/s]
+Found 4 sorry theorems to prove
+2026-12-10 04:45:31.633 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.trace:get_traced_repo_path:211 - The traced repo is available in the cache.
+Proving gcd_sample
+/root/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+ state:
+⊢ ∀ (n : ℕ), n.gcd n = n
+tactic: intro n
+ state: n : ℕ
+⊢ n.gcd n = n
+tactic: rw [← gcd_comm]
+ state: n : ℕ
+⊢ n.gcd n = n
+tactic: cases n
+ state: case zero
+
+⊢ Nat.gcd 0 0 = 0
+case succ
+n✝ : ℕ
+⊢ (n✝ + 1).gcd (n✝ + 1) = n✝ + 1
+tactic: swap
+ state: case zero
+
+⊢ Nat.gcd 0 0 = 0
+case succ
+n✝ : ℕ
+⊢ (n✝ + 1).gcd (n✝ + 1) = n✝ + 1
+tactic: simp
+generate proving data: /root/expLeanDJv2/src/sample/result/gcd_sample0001.csv
+SearchResult(n_goals_root=1, duration=3.8668205738067627, success=True, steps=5)
+intro n
+cases n
+simp
+2026-12-10 04:45:54.186 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.trace:get_traced_repo_path:211 - The traced repo is available in the cache.
+Proving add_change
+ state:
+⊢ ∀ (a b : ℕ), a + b = b + a
+tactic: simp
+ state:
+⊢ ∀ (a b : ℕ), a + b = b + a
+tactic: intro a b
+ state: a : ℕ
+b : ℕ
+⊢ a + b = b + a
+tactic: rfl
+ state: a : ℕ
+b : ℕ
+⊢ a + b = b + a
+tactic: apply add_comm
+generate proving data: /root/expLeanDJv2/src/sample/result/add_change0001.csv
+SearchResult(n_goals_root=1, duration=1.181492805480957, success=True, steps=4)
+intro a b
+apply add_comm
+2026-12-10 04:45:59.843 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.trace:get_traced_repo_path:211 - The traced repo is available in the cache.
+Proving schurNumber2
+ state:
+⊢ schurNumber 2 4
+tactic: rw [schurNumber_req]
+ state:
+⊢ schurNumber 2 4
+tactic: rw [schurNumber]
+ state:
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4
+tactic: rw [isGreatest_iff]
+ state:
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4
+tactic: rw [isGreatest_iff]
+ state:
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4
+tactic: rw [isGreatest_iff]
+ state:
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4
+tactic: rw [isGreatest_iff]
+ state:
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4
+tactic: rw [isGreatest_iff]
+ state:
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4
+tactic: simp only [schurNumber_req]
+ state:
+⊢ IsGreatest {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S} 4
+tactic: constructor
+ state: case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+tactic: swap
+ state: case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+tactic: swap
+ state: case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+tactic: swap
+ state: case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+tactic: swap
+ state: case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+tactic: swap
+ state: case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+tactic: rotate_left
+ state: case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+tactic: left
+ state: case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+tactic: left
+ state: case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+tactic: left
+ state: case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+tactic: left
+ state: case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+tactic: constructor
+ state: case left.left
+
+⊢ 0 < 4
+case left.right
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: swap
+ state: case left.left
+
+⊢ 0 < 4
+case left.right
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: rotate_left
+ state: case left.left
+
+⊢ 0 < 4
+tactic: decide
+generate proving data: /root/expLeanDJv2/src/sample/result/schurNumber20001.csv
+SearchResult(n_goals_root=1, duration=13.977881908416748, success=True, steps=23)
+rw [schurNumber]
+simp only [schurNumber_req]
+constructor
+rotate_left
+constructor
+rotate_left
+decide
+2026-12-10 04:46:16.535 +09:00 | DEBUG    | lean_dojo_v2.lean_dojo.data_extraction.trace:get_traced_repo_path:211 - The traced repo is available in the cache.
+Proving schurNumber1
+ state:
+⊢ schurNumber 1 1
+tactic: simp [schurNumber]
+ state:
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 1} 1
+tactic: rw [← maximal_iff_isGreatest]
+ state:
+⊢ Maximal (fun x => x ∈ {x | 0 < x ∧ schurNumber_req x 1}) 1
+tactic: simp
+ state:
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1
+tactic: simp
+ state:
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1
+tactic: rw [maximal_iff_exists_lt]
+ state:
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1
+tactic: simp
+ state:
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1
+tactic: rw [Maximal]
+ state:
+⊢ (0 < 1 ∧ schurNumber_req 1 1) ∧ ∀ ⦃y : ℕ⦄, 0 < y ∧ schurNumber_req y 1 → 1 ≤ y → y ≤ 1
+tactic: constructor
+ state: case left
+
+⊢ 0 < 1 ∧ schurNumber_req 1 1
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y ∧ schurNumber_req y 1 → 1 ≤ y → y ≤ 1
+tactic: rotate_left
+ state: case left
+
+⊢ 0 < 1 ∧ schurNumber_req 1 1
+tactic: simp [zero_lt_one]
+ state: case left
+
+⊢ schurNumber_req 1 1
+tactic: rw [schurNumber_req]
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: use P
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: left
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P,?_⟩
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: left
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P, fun S _ =>?_⟩
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P, fun S _ =>?_⟩
+ state: case left
+
+⊢ schurNumber_req 1 1
+tactic: rw [schurNumber_req]
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P,?_⟩
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: left
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: use P
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: left
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: use P
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: left
+ state: case left
+
+⊢ schurNumber_req 1 1
+tactic: rw [schurNumber_req]
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: left
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P, fun S _ =>?_⟩
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: left
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: left
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P,?_⟩
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: left
+ state: case left
+
+⊢ schurNumber_req 1 1
+tactic: simp [schurNumber_req]
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: use P
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: left
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P,?_⟩
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P, fun S hS ↦?_⟩
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: use P
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P, fun S hS =>?_⟩
+ state: case left
+
+⊢ schurNumber_req 1 1
+tactic: rfl
+ state: case left
+
+⊢ schurNumber_req 1 1
+tactic: rw [schurNumber_req]
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P, fun S hS ↦?_⟩
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P, fun S hS =>?_⟩
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P,?_⟩
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: left
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: refine ⟨P,?_⟩
+ state: case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S
+tactic: use P
+ state: case left
+
+⊢ 0 < 1 ∧ schurNumber_req 1 1
+tactic: constructor
+ state: case left.left
+
+⊢ 0 < 1
+case left.right
+
+⊢ schurNumber_req 1 1
+tactic: all_goals simp
+generate proving data: /root/expLeanDJv2/src/sample/result/schurNumber10001.csv
+SearchResult(n_goals_root=1, duration=19.959803581237793, success=True, steps=54)
+simp [schurNumber]
+rw [← maximal_iff_isGreatest]
+simp
+rw [Maximal]
+constructor
+rotate_left
+constructor
+all_goals simp
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-b1haenhn'}
+  warnings.warn(
+
+real    125m23.736s
+user    423m5.773s
+sys     93m48.783s

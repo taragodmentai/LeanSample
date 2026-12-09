@@ -1,0 +1,130 @@
+,step,all_goals,target_goal,use_tactic,is_apply_tactic,proving,error
+0,0,"
+⊢ schurNumber 2 4","
+⊢ schurNumber 2 4",rw [schurNumber_req],False,progress,"[Message(data='Failed to rewrite using equation theorems for `schurNumber_req`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+1,1,"
+⊢ schurNumber 2 4","
+⊢ schurNumber 2 4",rw [schurNumber],True,progress,
+2,2,"
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4","
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4",rw [isGreatest_iff],False,progress,"[Message(data='Unknown identifier `isGreatest_iff`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+3,3,"
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4","
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4",rw [isGreatest_iff],False,progress,"[Message(data='Unknown identifier `isGreatest_iff`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+4,4,"
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4","
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4",rw [isGreatest_iff],False,progress,"[Message(data='Unknown identifier `isGreatest_iff`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+5,5,"
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4","
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4",rw [isGreatest_iff],False,progress,"[Message(data='Unknown identifier `isGreatest_iff`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+6,6,"
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4","
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4",rw [isGreatest_iff],False,progress,"[Message(data='Unknown identifier `isGreatest_iff`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+7,7,"
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4","
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 2} 4",simp only [schurNumber_req],True,progress,
+8,8,"
+⊢ IsGreatest {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S} 4","
+⊢ IsGreatest {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S} 4",constructor,True,progress,
+9,9,"case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}","case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}",swap,False,progress,"[Message(data='goal index out of bounds', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+10,10,"case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}","case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}",swap,False,progress,"[Message(data='goal index out of bounds', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+11,11,"case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}","case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}",swap,False,progress,"[Message(data='goal index out of bounds', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+12,12,"case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}","case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}",swap,False,progress,"[Message(data='goal index out of bounds', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+13,13,"case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}","case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}",swap,False,progress,"[Message(data='goal index out of bounds', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+14,14,"case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}
+
+case right
+
+⊢ 4 ∈ upperBounds {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}","case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}",rotate_left,True,progress,
+15,15,"case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}","case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+16,16,"case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}","case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+17,17,"case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}","case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+18,18,"case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}","case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+19,19,"case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}","case left
+
+⊢ 4 ∈ {x | 0 < x ∧ ∃ P, ∀ S ∈ (↑P).parts, schur_req S}",constructor,True,progress,
+20,20,"case left.left
+
+⊢ 0 < 4
+
+case left.right
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left.left
+
+⊢ 0 < 4",swap,False,progress,"[Message(data='goal index out of bounds', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+21,21,"case left.left
+
+⊢ 0 < 4
+
+case left.right
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left.left
+
+⊢ 0 < 4",rotate_left,True,progress,
+22,22,"case left.left
+
+⊢ 0 < 4","case left.left
+
+⊢ 0 < 4",decide,True,end,

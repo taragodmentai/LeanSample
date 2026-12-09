@@ -1,0 +1,14 @@
+,step,all_goals,target_goal,use_tactic,is_apply_tactic,proving,error
+0,0,"
+⊢ ∀ (a b : ℕ), a + b = b + a","
+⊢ ∀ (a b : ℕ), a + b = b + a",intro a b,True,progress,
+1,1,"a : ℕ
+b : ℕ
+⊢ a + b = b + a","a : ℕ
+b : ℕ
+⊢ a + b = b + a",rfl,False,progress,"[Message(data='Tactic `rfl` failed: The left-hand side\n  a + b\nis not definitionally equal to the right-hand side\n  b + a\n\na b : ℕ\n⊢ a + b = b + a', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+2,2,"a : ℕ
+b : ℕ
+⊢ a + b = b + a","a : ℕ
+b : ℕ
+⊢ a + b = b + a",apply add_comm,True,end,

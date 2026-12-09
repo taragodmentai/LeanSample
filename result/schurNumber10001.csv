@@ -1,0 +1,233 @@
+,step,all_goals,target_goal,use_tactic,is_apply_tactic,proving,error
+0,0,"
+⊢ schurNumber 1 1","
+⊢ schurNumber 1 1",simp [schurNumber],True,progress,
+1,1,"
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 1} 1","
+⊢ IsGreatest {x | 0 < x ∧ schurNumber_req x 1} 1",rw [← maximal_iff_isGreatest],True,progress,
+2,2,"
+⊢ Maximal (fun x => x ∈ {x | 0 < x ∧ schurNumber_req x 1}) 1","
+⊢ Maximal (fun x => x ∈ {x | 0 < x ∧ schurNumber_req x 1}) 1",simp,True,progress,
+3,3,"
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1","
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1",simp,False,progress,"[Message(data='`simp` made no progress', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+4,4,"
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1","
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1",rw [maximal_iff_exists_lt],False,progress,"[Message(data='Unknown identifier `maximal_iff_exists_lt`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+5,5,"
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1","
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1",simp,False,progress,"[Message(data='`simp` made no progress', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+6,6,"
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1","
+⊢ Maximal (fun x => 0 < x ∧ schurNumber_req x 1) 1",rw [Maximal],True,progress,
+7,7,"
+⊢ (0 < 1 ∧ schurNumber_req 1 1) ∧ ∀ ⦃y : ℕ⦄, 0 < y ∧ schurNumber_req y 1 → 1 ≤ y → y ≤ 1","
+⊢ (0 < 1 ∧ schurNumber_req 1 1) ∧ ∀ ⦃y : ℕ⦄, 0 < y ∧ schurNumber_req y 1 → 1 ≤ y → y ≤ 1",constructor,True,progress,
+8,8,"case left
+
+⊢ 0 < 1 ∧ schurNumber_req 1 1
+
+case right
+
+⊢ ∀ ⦃y : ℕ⦄, 0 < y ∧ schurNumber_req y 1 → 1 ≤ y → y ≤ 1","case left
+
+⊢ 0 < 1 ∧ schurNumber_req 1 1",rotate_left,True,progress,
+9,9,"case left
+
+⊢ 0 < 1 ∧ schurNumber_req 1 1","case left
+
+⊢ 0 < 1 ∧ schurNumber_req 1 1",simp [zero_lt_one],True,progress,
+10,10,"case left
+
+⊢ schurNumber_req 1 1","case left
+
+⊢ schurNumber_req 1 1",rw [schurNumber_req],True,progress,
+11,11,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",use P,False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+12,12,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+13,13,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P,?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+14,14,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+15,15,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S _ =>?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+16,16,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S _ =>?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+17,18,"case left
+
+⊢ schurNumber_req 1 1","case left
+
+⊢ schurNumber_req 1 1",rw [schurNumber_req],True,progress,
+18,19,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P,?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+19,20,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+20,21,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",use P,False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+21,22,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+22,23,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",use P,False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+23,24,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+24,26,"case left
+
+⊢ schurNumber_req 1 1","case left
+
+⊢ schurNumber_req 1 1",rw [schurNumber_req],True,progress,
+25,27,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+26,28,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S _ =>?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+27,29,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+28,30,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+29,31,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P,?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+30,32,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+31,34,"case left
+
+⊢ schurNumber_req 1 1","case left
+
+⊢ schurNumber_req 1 1",simp [schurNumber_req],True,progress,
+32,35,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",use P,False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+33,36,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+34,37,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P,?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+35,38,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S hS ↦?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+36,39,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",use P,False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+37,40,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S hS =>?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+38,42,"case left
+
+⊢ schurNumber_req 1 1","case left
+
+⊢ schurNumber_req 1 1",rfl,False,progress,"[Message(data='Tactic `rfl` failed: No `[refl]` lemma registered for relation\n  schurNumber_req\n\nHint: Add the `[refl]` attribute to reflexivity lemmas for `schurNumber_req` to use this tactic\n\ncase left\n⊢ schurNumber_req 1 1', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+39,43,"case left
+
+⊢ schurNumber_req 1 1","case left
+
+⊢ schurNumber_req 1 1",rw [schurNumber_req],True,progress,
+40,44,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S hS ↦?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+41,45,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P, fun S hS =>?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+42,46,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P,?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+43,47,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",left,False,progress,"[Message(data='Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors\n\ncase left\n⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind=None)]"
+44,48,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","refine ⟨P,?_⟩",False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+45,49,"case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S","case left
+
+⊢ ∃ P, ∀ S ∈ (↑P).parts, schur_req S",use P,False,progress,"[Message(data='Unknown identifier `P`', pos=Position(line=0, column=0), pos_end=None, severity=<Severity.ERROR: 3>, kind='lean.unknownIdentifier._namedError')]"
+46,52,"case left
+
+⊢ 0 < 1 ∧ schurNumber_req 1 1","case left
+
+⊢ 0 < 1 ∧ schurNumber_req 1 1",constructor,True,progress,
+47,53,"case left.left
+
+⊢ 0 < 1
+
+case left.right
+
+⊢ schurNumber_req 1 1","case left.left
+
+⊢ 0 < 1",all_goals simp,True,end,
